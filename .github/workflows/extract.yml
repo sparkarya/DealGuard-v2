@@ -15,6 +15,7 @@ jobs:
       - name: Extract project
         run: |
           unzip -o dealguard_v2.zip -d /tmp/dealguard
+          rm -rf /tmp/dealguard/dealguard/.github
           cp -a /tmp/dealguard/dealguard/. .
           rm dealguard_v2.zip
 
