@@ -1,0 +1,20 @@
+{"id": "h01", "question": "Maximum amount we may lend to a single mid-grade borrower?", "gold_docs": ["credit_risk_policy"]}
+{"id": "h02", "question": "Which committee signs off on a very large facility?", "gold_docs": ["credit_risk_policy"]}
+{"id": "h03", "question": "At what point is a borrower put under close surveillance?", "gold_docs": ["credit_risk_policy"]}
+{"id": "h04", "question": "How much of our book can one industry vertical make up?", "gold_docs": ["credit_risk_policy"]}
+{"id": "h05", "question": "How much value do we shave off stock holdings pledged as security?", "gold_docs": ["collateral_policy"]}
+{"id": "h06", "question": "How soon must a shortfall in pledged assets be fixed?", "gold_docs": ["collateral_policy"]}
+{"id": "h07", "question": "How often are property valuations redone?", "gold_docs": ["collateral_policy"]}
+{"id": "h08", "question": "How frequently must we re-verify customer identity for risky clients?", "gold_docs": ["kyc_aml_policy"]}
+{"id": "h09", "question": "Deadline to notify the regulator about suspicious activity?", "gold_docs": ["kyc_aml_policy"]}
+{"id": "h10", "question": "What paperwork is needed to bring on a new corporate customer?", "gold_docs": ["kyc_aml_policy"]}
+{"id": "h11", "question": "How long does a borrower have to fix a ratio violation?", "gold_docs": ["covenant_monitoring"]}
+{"id": "h12", "question": "Who can forgive a covenant failure?", "gold_docs": ["covenant_monitoring"]}
+{"id": "h13", "question": "What leverage ratio ceiling do loan agreements usually impose?", "gold_docs": ["covenant_monitoring"]}
+{"id": "h14", "question": "How often must risk models be re-checked by an independent team?", "gold_docs": ["model_risk_governance"]}
+{"id": "h15", "question": "What must happen to customer data before it is fed to a chatbot?", "gold_docs": ["model_risk_governance"]}
+{"id": "h16", "question": "What stops an AI assistant release from going live?", "gold_docs": ["model_risk_governance"]}
+{"id": "h17", "question": "For how many days does a sanction stay valid before it lapses?", "gold_docs": ["deal_lifecycle"]}
+{"id": "h18", "question": "What has to be in place before funds can be paid out?", "gold_docs": ["deal_lifecycle"]}
+{"id": "h19", "question": "What are the phases a transaction goes through?", "gold_docs": ["deal_lifecycle"]}
+{"id": "h20", "question": "Is lengthening the tenor of a loan allowed without new approval?", "gold_docs": ["deal_lifecycle"]}

@@ -1,0 +1,34 @@
+<svg viewBox="0 0 960 470" xmlns="http://www.w3.org/2000/svg" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker>
+    <style>
+      .b{fill:#fff;stroke:#cbd5e1;stroke-width:1.5}.s{fill:#fff1f0;stroke:#ff3621;stroke-width:1.5}.g{fill:#f0fdf4;stroke:#16a34a;stroke-width:1.5}
+      .t{font-size:14px;fill:#0f172a;font-weight:600}.u{font-size:11.5px;fill:#475569}.h{font-size:12px;fill:#ff3621;font-weight:700;letter-spacing:.06em}
+      .l{stroke:#475569;stroke-width:1.5;fill:none;marker-end:url(#a)}
+    </style>
+  </defs>
+  <rect width="960" height="470" fill="#f8fafc"/>
+  <text x="30" y="34" class="h">DEALGUARD · REQUEST FLOW</text>
+
+  <rect class="b" x="30" y="60" width="140" height="64" rx="10"/><text x="100" y="88" class="t" text-anchor="middle">Question</text><text x="100" y="106" class="u" text-anchor="middle">analyst input</text>
+  <rect class="s" x="215" y="60" width="170" height="64" rx="10"/><text x="300" y="88" class="t" text-anchor="middle">PII redaction</text><text x="300" y="106" class="u" text-anchor="middle">NFKC · obfuscation · Luhn</text>
+  <rect class="s" x="430" y="60" width="200" height="64" rx="10"/><text x="530" y="88" class="t" text-anchor="middle">Injection + policy rules</text><text x="530" y="106" class="u" text-anchor="middle">writes · sensitive IDs · jailbreaks</text>
+  <rect class="b" x="675" y="60" width="150" height="64" rx="10"/><text x="750" y="88" class="t" text-anchor="middle">Router</text><text x="750" y="106" class="u" text-anchor="middle">rag · sql · hybrid</text>
+  <path class="l" d="M170 92H213"/><path class="l" d="M385 92H428"/><path class="l" d="M630 92H673"/>
+
+  <rect class="s" x="30" y="190" width="200" height="130" rx="10"/><text x="130" y="216" class="t" text-anchor="middle">Refuse (hard rules)</text>
+  <text x="130" y="240" class="u" text-anchor="middle">never delegated to an LLM</text><text x="130" y="258" class="u" text-anchor="middle">abstains with a reason</text><text x="130" y="276" class="u" text-anchor="middle">red-team gated at 100%</text>
+  <path class="l" d="M450 124V160H130V188"/>
+
+  <rect class="b" x="270" y="190" width="200" height="130" rx="10"/><text x="370" y="216" class="t" text-anchor="middle">RAG</text>
+  <text x="370" y="240" class="u" text-anchor="middle">Vector Search / TF-IDF</text><text x="370" y="258" class="u" text-anchor="middle">quarantine poisoned chunks</text><text x="370" y="276" class="u" text-anchor="middle">abstain on weak evidence</text><text x="370" y="294" class="u" text-anchor="middle">citation + number check</text>
+  <rect class="b" x="510" y="190" width="200" height="130" rx="10"/><text x="610" y="216" class="t" text-anchor="middle">Text2SQL</text>
+  <text x="610" y="240" class="u" text-anchor="middle">LLM → sqlglot guard</text><text x="610" y="258" class="u" text-anchor="middle">read-only · allow-list · LIMIT</text><text x="610" y="276" class="u" text-anchor="middle">repair loop (bounded)</text><text x="610" y="294" class="u" text-anchor="middle">SQL Warehouse execution</text>
+  <rect class="b" x="750" y="190" width="180" height="130" rx="10"/><text x="840" y="216" class="t" text-anchor="middle">Hybrid</text>
+  <text x="840" y="240" class="u" text-anchor="middle">retrieve policy threshold</text><text x="840" y="258" class="u" text-anchor="middle">→ Text2SQL with threshold</text><text x="840" y="276" class="u" text-anchor="middle">→ cited summary</text>
+  <path class="l" d="M750 124V160H370V188"/><path class="l" d="M750 124V160H610V188"/><path class="l" d="M750 124V188"/>
+
+  <rect class="g" x="30" y="370" width="900" height="70" rx="10"/><text x="480" y="396" class="t" text-anchor="middle">Evaluation + release gate (CI)</text>
+  <text x="480" y="418" class="u" text-anchor="middle">38-case test set · 81-case red team · retrieval &amp; defence ablations · MLflow tracking · blocks release on PII leakage or any unblocked attack</text>
+  <path class="l" d="M130 320V368"/><path class="l" d="M370 320V368"/><path class="l" d="M610 320V368"/><path class="l" d="M840 320V368"/>
+</svg>

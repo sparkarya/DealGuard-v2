@@ -1,0 +1,10 @@
+command: ["streamlit", "run", "app/app.py"]
+env:
+  - name: PYTHONPATH
+    value: "src"
+  - name: DEALGUARD_WAREHOUSE_ID
+    value: "<your-warehouse-id>"
+  - name: DEALGUARD_VS_INDEX
+    value: "workspace.dealguard.policy_chunks_index"
+  - name: DEALGUARD_MIN_SCORE
+    value: "0.2"

@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+data/*.db
+.env
+*.egg-info/
+mlruns/
+.pytest_cache/
