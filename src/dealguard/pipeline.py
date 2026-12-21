@@ -83,9 +83,31 @@ class DealGuard:
     def _abstain(self, a: Answer, reason: str) -> None:
         a.abstained, a.reason = True, reason
         a.answer = f"I can't answer this: {reason}."
-
     def _retrieve(self, a: Answer):
-        chunks = self.retriever.search(a.redacted_question, k=self.s.top_k)
+        query = a.redacted_question
+        q = query.lower()
+
+        if a.route == "hybrid":
+            if any(term in q for term in (
+                "single-name", "single name",
+                "counterparty limit",
+                "counterparties", "concentration"
+            )):
+                query += (
+                    " single name exposure limit "
+                    "counterparty concentration "
+                    "credit risk policy threshold"
+                )
+
+        chunks = self.retriever.search(
+            query, k=self.s.top_k
+        )
+
+        a.trace.append({
+            "step": "query_expansion",
+            "original": a.redacted_question,
+            "expanded": query
+        })
         if self.quarantine_enabled:
             chunks, removed = quarantine(chunks)
             if removed:
